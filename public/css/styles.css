@@ -1,0 +1,115 @@
+/* Global layout */
+body {
+  background-color: #f5f7fa;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar navigation */
+.sidebar {
+  min-height: 100vh;
+  border-right: 1px solid #ddd;
+  background: #ffffff;
+}
+
+.list-group-item {
+  border-radius: 0 !important;
+  padding: 14px 18px;
+  font-size: 1rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.list-group-item:hover {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+.list-group-item.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+
+/* Content spacing */
+.main-content {
+  padding: 25px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Table styling */
+.table th {
+  background-color: #e9ecef;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Forms */
+form label {
+  font-weight: 600;
+}
+
+form .form-control {
+  border-radius: 6px;
+  padding: 10px;
+}
+
+form .btn {
+  border-radius: 6px;
+  padding: 10px 20px;
+}
+
+/* Cards for forms */
+.form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Footer */
+footer {
+  background: #ffffff;
+  border-top: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 6px !important;
+}
+
+.btn-primary {
+  padding: 8px 16px;
+}
+
+.btn-danger {
+  padding: 8px 16px;
+}
+
+/* Inputs */
+input.form-control, textarea.form-control, select.form-control {
+  margin-bottom: 12px;
+}
+
+/* Image thumbnails */
+.quote-image, .author-image {
+  max-width: 120px;
+  border-radius: 6px;
+}
+
+/* Page spacing */
+.page-section {
+  margin-bottom: 40px;
+}

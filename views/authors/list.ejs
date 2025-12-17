@@ -1,0 +1,21 @@
+<h2>Authors</h2>
+<a href="/authors/new" class="btn btn-primary mb-3">Add New Author</a>
+
+<table class="table table-striped">
+  <tr>
+    <th>Name</th>
+    <th>Profession</th>
+    <th>Actions</th>
+  </tr>
+
+  <% authors.forEach(a => { %>
+  <tr>
+    <td><%= a.firstName %> <%= a.lastName %></td>
+    <td><%= a.profession %></td>
+    <td>
+      <a href="/authors/edit/<%= a.authorId %>" class="btn btn-warning btn-sm">Edit</a>
+      <a href="/authors/delete/<%= a.authorId %>" class="btn btn-danger btn-sm">Delete</a>
+    </td>
+  </tr>
+  <% }) %>
+</table>

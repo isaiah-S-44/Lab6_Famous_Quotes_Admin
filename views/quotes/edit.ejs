@@ -1,0 +1,30 @@
+<h1>Edit Quote</h1>
+
+<form method="POST">
+
+  <label class="form-label">Quote</label>
+  <textarea name="quote" class="form-control" required><%= quote.quote %></textarea>
+
+  <label class="form-label mt-3">Author</label>
+  <select name="authorId" class="form-select" required>
+    <% authors.forEach(a => { %>
+      <option value="<%= a.authorId %>"
+              <%= a.authorId === quote.authorId ? "selected" : "" %>>
+        <%= a.firstName %> <%= a.lastName %>
+      </option>
+    <% }) %>
+  </select>
+
+  <label class="form-label mt-3">Category</label>
+  <select name="category" class="form-select" required>
+    <% categories.forEach(c => { %>
+      <option value="<%= c.categoryName %>"
+              <%= c.categoryName === quote.category ? "selected" : "" %>>
+        <%= c.categoryName %>
+      </option>
+    <% }) %>
+  </select>
+
+  <button class="btn btn-success mt-4">Update Quote</button>
+
+</form>

@@ -1,0 +1,33 @@
+<h1>Quotes</h1>
+
+<a href="/quotes/new" class="btn btn-primary mb-3">Add New Quote</a>
+
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>Quote</th>
+      <th>Author</th>
+      <th>Category</th>
+      <th style="width:150px;">Actions</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% if (quotes.length === 0) { %>
+      <tr><td colspan="4" class="text-center text-muted">No quotes yet.</td></tr>
+    <% } else { %>
+      <% quotes.forEach(q => { %>
+        <tr>
+          <td><%= q.quote %></td>
+          <td><%= q.firstName %> <%= q.lastName %></td>
+          <td><%= q.category %></td>
+          <td>
+            <a href="/quotes/edit/<%= q.quoteId %>" class="btn btn-warning btn-sm">Edit</a>
+            <a href="/quotes/delete/<%= q.quoteId %>" class="btn btn-danger btn-sm"
+               onclick="return confirm('Delete this quote?')">Delete</a>
+          </td>
+        </tr>
+      <% }) %>
+    <% } %>
+  </tbody>
+</table>

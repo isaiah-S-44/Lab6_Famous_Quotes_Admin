@@ -1,0 +1,54 @@
+<h2>Edit Author</h2>
+
+<form method="POST">
+
+  <div class="mb-2">
+    <label>First Name</label>
+    <input name="firstName" class="form-control" value="<%= author.firstName %>">
+  </div>
+
+  <div class="mb-2">
+    <label>Last Name</label>
+    <input name="lastName" class="form-control" value="<%= author.lastName %>">
+  </div>
+
+  <div class="mb-2">
+    <label>Date of Birth</label>
+    <input type="date" name="dob" class="form-control" value="<%= author.dobISO %>">
+  </div>
+
+  <div class="mb-2">
+    <label>Date of Death</label>
+    <input type="date" name="dod" class="form-control" value="<%= author.dodISO %>">
+  </div>
+
+  <div class="mb-2">
+    <label>Sex</label>
+    <select name="sex" class="form-control">
+      <option value="M" <%= author.sex=="M"?"selected":"" %>>Male</option>
+      <option value="F" <%= author.sex=="F"?"selected":"" %>>Female</option>
+    </select>
+  </div>
+
+  <div class="mb-2">
+    <label>Profession</label>
+    <input name="profession" class="form-control" value="<%= author.profession %>">
+  </div>
+
+  <div class="mb-2">
+    <label>Country</label>
+    <input name="country" class="form-control" value="<%= author.country %>">
+  </div>
+
+  <div class="mb-2">
+    <label>Portrait URL</label>
+    <input name="portrait" class="form-control" value="<%= author.portrait %>">
+  </div>
+
+  <div class="mb-2">
+    <label>Biography</label>
+    <textarea name="biography" class="form-control"><%= author.biography %></textarea>
+  </div>
+
+  <button class="btn btn-primary mt-3">Update Author</button>
+</form>
